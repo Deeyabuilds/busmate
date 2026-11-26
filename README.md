@@ -91,4 +91,4 @@ BusMate/
 └── README.md
 ```
 
-For details about the system design and implementation, see the `documentation/` directory.
+only for college purpose
